@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Receta Mexicana</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main id="tarjeta">
+    <div class="receta-item">
+      <img src="img/img-1.png" alt="Enchiladas verdes" onclick="mostrarReceta('info-enchiladas')">
+      <div id="info-enchiladas" class="info-receta">
+        <div class="receta-contenido">
+          <div class="contenido-dividido">
+            <div class="receta-texto">
+              <h1>Enchiladas Verdes</h1>
+              <h3>Ingredientes principales:</h3>
+              <ul>
+                <li>Tortillas de maíz</li>
+                <li>Pollo deshebrado</li>
+                <li>Salsa verde (tomatillo, chile, ajo, cebolla)</li>
+                <li>Lechuga rallada</li>
+                <li>Queso fresco desmoronado</li>
+                <li>Crema al gusto</li>
+              </ul>
+              <h3>Descripción:</h3>
+              <p>Las enchiladas verdes son un platillo tradicional mexicano, servido con salsa de tomatillo y decorado con lechuga, queso y crema. Se presentan en platos de barro decorativos que realzan su autenticidad cultural.</p>
+            </div>
+            <div class="receta-imagen">
+              <img src="img/img-1.png" alt="Enchiladas verdes">
+            </div>
+          </div>
+          <button class="boton-cerrar" onclick="cerrarReceta('info-enchiladas')">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="ejecucion.js"></script>
+</body>
+</html>
